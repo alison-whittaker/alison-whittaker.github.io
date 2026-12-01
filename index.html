@@ -14,27 +14,12 @@
   <link rel="stylesheet" href="homepage.css?v=colleague-recommendations">
   <script defer src="script.js"></script>
   <style id="prototype-clean-styles">
-    #prototypes .prototype-clean { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px 32px; align-items: center; text-align: left; }
-    #prototypes .prototype-clean-heading { min-width: 0; }
-    #prototypes .eyebrow { margin: 0 0 8px; }
-    #prototypes h2 { margin: 0; font-size: clamp(1.42rem, 2.2vw, 2.1rem); line-height: 1.15; letter-spacing: -.025em; }
-    #prototypes .prototype-clean-heading > p:not(.eyebrow) { max-width: 56ch; margin: 10px 0 0; color: var(--muted); font-size: .88rem; line-height: 1.5; }
-    #prototypes .prototype-clean-links { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: flex-end; }
-    #prototypes .prototype-clean-links .button { white-space: nowrap; min-height: 42px; }
-    #prototypes .prototype-clean-note { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: .72rem; line-height: 1.5; text-align: left; }
-    @media (max-width: 1000px) {
-      #prototypes .prototype-clean { grid-template-columns: 1fr; gap: 16px; }
-      #prototypes .prototype-clean-links { justify-content: flex-start; }
-      #prototypes .prototype-clean-note { grid-column: 1; }
-    }
-    @media (max-width: 380px) {
-      #prototypes .prototype-clean-links { display: grid; grid-template-columns: 1fr; }
-      #prototypes .prototype-clean-links .button { justify-content: flex-start; }
-    }
-    #prototypes .prototype-preview { grid-column: 1 / -1; display: block; margin-top: 12px; border: 1px solid var(--muted); border-radius: 12px; overflow: hidden; }
-    #prototypes .prototype-preview img { display: block; width: 100%; height: auto; }
-    #prototypes .prototype-clean-try { grid-column: 1 / -1; margin: 4px 0 0; color: var(--muted); font-size: .88rem; line-height: 1.5; }
-    #prototypes .prototype-preview:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    #prototypes .prototype-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    #prototypes .prototype-card { display: flex; flex-direction: column; align-items: flex-start; padding: 28px; border: 1px solid #dcdfea; border-radius: 12px; background: #fff; }
+    #prototypes .prototype-card h3 { margin: 0 0 12px; font-size: 1.35rem; line-height: 1.2; }
+    #prototypes .prototype-card p { margin: 0 0 20px; color: var(--muted); line-height: 1.55; }
+    #prototypes .prototype-card .button { margin-top: auto; }
+    @media (max-width: 700px) { #prototypes .prototype-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -256,22 +241,26 @@
     </section>
 
     <section class="section prototype-section" id="prototypes" aria-labelledby="prototype-title">
-      <div class="wrap prototype-clean">
-        <div class="prototype-clean-heading">
-          <p class="eyebrow">Interactive prototype</p>
-          <h2 id="prototype-title">Quarterly Execution Scorecard</h2>
-          <p>Can leaders see what’s ready, what’s blocked, and where decisions are needed before the quarter begins? Explore a scorecard by goal or demo leader, with executive gaps and wins, readiness measures, workstream drilldowns, and a related process-question skill with fictional source guides.</p>
-          <p>Illustrates my approach to portfolio governance, dependency visibility, and execution accountability.</p>
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Interactive prototypes</p>
+            <h2 id="prototype-title">Explore the scorecards.</h2>
+          </div>
+          <p>Explore interactive mockups built with fictional data.</p>
         </div>
-        <div class="prototype-clean-links">
-          <a class="button button-primary" href="decision-intelligence.html">Explore the prototype →</a>
+        <div class="prototype-grid">
+          <article class="prototype-card">
+            <h3>Quarterly Execution Scorecard</h3>
+            <p>Explore readiness, dependencies, and decisions by goal or demo leader, with workstream drilldowns and a process-question skill.</p>
+            <a class="button button-primary" href="decision-intelligence.html">Explore the execution scorecard →</a>
+          </article>
+          <article class="prototype-card">
+            <h3>AI Investment &amp; Value Scorecard</h3>
+            <p>Explore AI spending, adoption, estimated capacity value, and decisions to scale, improve, or gather more evidence.</p>
+            <a class="button button-primary" href="ai-investment.html">Explore the AI value scorecard →</a>
+          </article>
         </div>
-        <a class="prototype-preview" href="decision-intelligence.html" aria-label="Explore the Quarterly Execution Scorecard prototype">
-          <img src="prototype-preview.png?v=scorecard-v2" alt="Quarterly Execution Scorecard interface showing readiness scores by annual goal, planning detail, dependency decisions, and delivery traceability." width="1280" height="720" loading="lazy">
-        </a>
-        <p class="prototype-clean-try"><strong>Try this:</strong> Ask “How do I submit a dependency?” in the process skill, then inspect a demo’s readiness gaps.</p>
-        <p class="prototype-clean-note">Interactive mockup · Fictional data · Illustrative daily-refresh concept</p>
-        <article style="grid-column:1 / -1;border:1px solid #dcdfea;border-radius:12px;padding:24px;margin-top:12px;background:#fff"><p class="eyebrow">Interactive companion prototype</p><h2>AI Investment &amp; Value Scorecard</h2><p style="max-width:65ch;color:var(--muted)">Is the investment delivering value, and where should leaders act? Explore fictional AI spend, adoption, estimated capacity value, and decisions to scale, improve, or gather evidence.</p><p><a class="button button-secondary" href="ai-investment.html">Explore the AI value scorecard</a></p><p class="prototype-clean-note">Interactive mockup · Fictional data · Illustrative estimates</p></article>
       </div>
     </section>
 
