@@ -315,3 +315,30 @@ body > footer { padding-block:18px; background:var(--paper); color:var(--muted);
  .testimonial-card-featured { padding:20px; }
  .testimonial-card-featured > p { font-size:.9rem; line-height:1.65; }
 }
+
+/* Portfolio cleanup: shared spacing, restrained cards, and readable disclosure controls. */
+.hero { padding-block: 56px; }
+.proof-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.proof-card { min-height: 0; padding: 17px; }
+.proof-card strong { font-size: 1.55rem; }
+.prototype-section { padding-block: 48px; }
+.prototype-card { box-shadow: none; }
+.experience-more { margin-top: 12px; }
+.experience-more summary { color: var(--forest); font-weight: 650; cursor: pointer; width: fit-content; }
+.experience-more summary:hover { text-decoration: underline; }
+.experience-more summary:focus-visible { outline: 3px solid #3e7865; outline-offset: 4px; }
+.experience-more ul { margin-top: 12px; }
+.authority-section { padding-block: 30px; }
+.search-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.search-grid .tools-card { grid-column: 1 / -1; }
+.search-grid p { font-size: .85rem; line-height: 1.7; }
+@media(max-width: 900px) { .proof-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media(max-width: 680px) { .hero { padding-block: 36px; } .proof-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .proof-card { padding: 12px; } .proof-card strong { font-size: 1.3rem; } .search-grid { grid-template-columns: 1fr; } .search-grid .tools-card { grid-column: auto; } .prototype-section { padding-block: 32px; } }
+@media(max-width: 390px) { .proof-grid { grid-template-columns: 1fr; } }
+
+.hero-profile .proof-card:last-child { grid-column: 1 / -1; }
+@media(max-width: 680px) { .hero-profile .proof-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } .hero-profile .proof-card:last-child { grid-column: auto; } }
+@media(max-width: 390px) { .hero-profile .proof-grid { grid-template-columns: 1fr; } }
+
+.hero-profile .proof-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hero-profile .proof-card:last-child { grid-column: 1 / -1; }
